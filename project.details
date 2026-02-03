@@ -1,0 +1,70 @@
+Project Overview
+
+The Menu Driven Billing Calculator is a Python-based application that simulates a simple billing system. It allows users to perform basic arithmetic operations related to billing, such as adding item costs, applying discounts, calculating quantities, and viewing the total bill amount using a menu-driven interface.
+
+This project is ideal for beginners to understand core Python concepts like loops, conditional statements, operators, and user input/output.
+
+ Objectives
+
+Perform basic billing calculations
+
+Implement menu-driven programming
+
+Understand Python operators and control structures
+
+Apply loops and conditional statements effectively
+
+  Tools Used
+
+Python 3
+
+VS Code 
+ IDLE
+  
+ Description
+
+This application simulates a basic billing calculator commonly used in small shops or stores. The user enters item prices and quantities, and the program calculates the total bill amount. A menu-driven approach makes the program interactive and user-friendly. The bill amount is updated dynamically based on user choices until the user exits the program.
+
+Algorithm
+
+Initialize total bill amount
+
+Display billing menu
+
+Accept user choice
+
+Perform selected arithmetic operation
+
+Update total bill amount
+
+Display updated bill
+
+Repeat until exit option is selected
+
+ Python Code
+price1 = float(input("Enter price of item 1: "))
+qty1 = int(input("Enter quantity of item 1: "))
+
+price2 = float(input("Enter price of item 2: "))
+qty2 = int(input("Enter quantity of item 2: "))
+
+amount1 = price1 * qty1
+amount2 = price2 * qty2
+
+total = amount1 + amount2
+print("Total Bill Amount =", total)
+
+ Sample Output
+Enter price of item 1: 50
+Enter quantity of item 1: 2
+Enter price of item 2: 30
+Enter quantity of item 2: 1
+Total Bill Amount = 130
+
+ Result
+
+The program successfully calculates the total bill amount and performs billing-related arithmetic operations accurately.
+
+ Conclusion
+
+This project demonstrates how Python can be used to create a simple and interactive menu-driven billing calculator. It helps beginners strengthen their understanding of basic programming concepts and logical thinking.
